@@ -1,0 +1,5 @@
+{
+  "name": "Andromeda: Gemini Hybrid Assistant",
+  "description": "A futuristic web application featuring a live human-hybrid android assistant powered by the Gemini API. Users can engage in low-latency chat, perform complex tasks with thinking mode, and edit images using text prompts.",
+  "requestFramePermissions": []
+}
